@@ -11,10 +11,10 @@
   "devDependencies": {
     "@nuxt/devtools": "latest",
     "@nuxtjs/tailwindcss": "^6.8.0",
-    "@types/node": "^18.17.0",
+    "@types/node": "^24.19.4",
     "nuxt": "^3.6.5"
   },
   "volta": {
-    "node": "18.17.0"
+    "node": "24.22.3"
   }
 }
