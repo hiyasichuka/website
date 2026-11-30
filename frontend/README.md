@@ -4,11 +4,12 @@ Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introdu
 
 ## Setup
 
-Make sure to install the dependencies:
+Run these commands from `frontend/` using the Node.js version pinned in the
+`volta` section of `package.json`.
 
 ```bash
 # npm
-npm install
+npm ci
 
 # pnpm
 pnpm install
@@ -61,3 +62,12 @@ yarn preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+GitHub Pages serves this project at `/website/` from `main/docs`. To generate
+a local copy with the same URL prefix, run:
+
+```bash
+NUXT_APP_BASE_URL=/website/ npm run generate
+```
+
+The generated files are in `.output/public/`.
